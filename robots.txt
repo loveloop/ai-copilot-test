@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
 
-# 실제 사이트 도메인으로 교체하세요.
-Sitemap: https://www.example.com/sitemap.xml
+Sitemap: https://ai-copilot-test.vercel.app/sitemap.xml
